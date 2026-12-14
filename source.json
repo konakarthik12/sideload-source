@@ -24,6 +24,25 @@
       "category": "entertainment",
       "versions": [
         {
+          "version": "21.50.4",
+          "buildVersion": "21.50.4",
+          "date": "2026-12-13T21:15:42Z",
+          "localizedDescription": "v1.2.2 (YTKACE_1.2.2_YouTube_21.50.4.ipa)\n\nby @itzzace0\n\nWhat's new:\n• Updated to YouTube 21.50.4\n• Pause and resume downloads\n• Added YTKACE Compact tab bar (about the size of YouTube's)\n• Added Portrait Fullscreen\n• Added Still Frame Thumbnails\n• Shorts speed up to 5x, plus a Shorts speed button\n• Added Low Contrast\n• Added update alerts\n• Added app icon picker\n• Added 120 Hz\n• Added Quick Setup on first launch\n• Added Fullscreen When Unfolded and Avoid Camera Hole for the iPhone Duo\n• Casting finds TVs on sideloaded installs\n\nFixed:\n• Hide Voice Search not hiding the mic\n• Hold Search to Open Link doing nothing\n• OLED action sheets not going black\n• Renaming the Library tab not sticking\n• Feed posts removing the whole section instead of just the post\n• Custom tabs vanishing on the Shorts tab bar\n• Disable HDR in LiveContainer\n• Crash on video start with Classic Quality Menu\n• Direct download audio quality and untitled playlist downloads\n• Downloads stopping at the length of the playing video\n• Play Shorts Once not working on its own\n• TV stream playback\n\nYouTube 21.50.4 requires iOS 17, so there are two IPAs:\n• `YTKACE_1.2.2_YouTube_21.50.4.ipa` for iOS 17 and newer\n• `YTKACE_1.2.2_YouTube_iOS16_21.33.6.ipa` for iOS 16",
+          "downloadURL": "https://github.com/itzzace/ytkace/releases/download/v1.2.2/YTKACE_1.2.2_YouTube_21.50.4.ipa",
+          "size": 146182910,
+          "minOSVersion": "17.0"
+        },
+        {
+          "version": "21.33.6",
+          "buildVersion": "21.33.6",
+          "date": "2026-12-13T21:15:42Z",
+          "localizedDescription": "v1.2.2 (YTKACE_1.2.2_YouTube_iOS16_21.33.6.ipa)\n\nby @itzzace0\n\nWhat's new:\n• Updated to YouTube 21.50.4\n• Pause and resume downloads\n• Added YTKACE Compact tab bar (about the size of YouTube's)\n• Added Portrait Fullscreen\n• Added Still Frame Thumbnails\n• Shorts speed up to 5x, plus a Shorts speed button\n• Added Low Contrast\n• Added update alerts\n• Added app icon picker\n• Added 120 Hz\n• Added Quick Setup on first launch\n• Added Fullscreen When Unfolded and Avoid Camera Hole for the iPhone Duo\n• Casting finds TVs on sideloaded installs\n\nFixed:\n• Hide Voice Search not hiding the mic\n• Hold Search to Open Link doing nothing\n• OLED action sheets not going black\n• Renaming the Library tab not sticking\n• Feed posts removing the whole section instead of just the post\n• Custom tabs vanishing on the Shorts tab bar\n• Disable HDR in LiveContainer\n• Crash on video start with Classic Quality Menu\n• Direct download audio quality and untitled playlist downloads\n• Downloads stopping at the length of the playing video\n• Play Shorts Once not working on its own\n• TV stream playback\n\nYouTube 21.50.4 requires iOS 17, so there are two IPAs:\n• `YTKACE_1.2.2_YouTube_21.50.4.ipa` for iOS 17 and newer\n• `YTKACE_1.2.2_YouTube_iOS16_21.33.6.ipa` for iOS 16",
+          "downloadURL": "https://github.com/itzzace/ytkace/releases/download/v1.2.2/YTKACE_1.2.2_YouTube_iOS16_21.33.6.ipa",
+          "size": 134948183,
+          "minOSVersion": "16.0",
+          "maxOSVersion": "16.99"
+        },
+        {
           "version": "21.49.5",
           "buildVersion": "21.49.5",
           "date": "2026-12-07T17:57:10Z",
@@ -31,16 +50,6 @@
           "downloadURL": "https://github.com/itzzace/ytkace/releases/download/v1.2.1/YTKACE_1.2.1_YouTube_21.49.5.ipa",
           "size": 145153499,
           "minOSVersion": "17.0"
-        },
-        {
-          "version": "21.33.6",
-          "buildVersion": "21.33.6",
-          "date": "2026-12-07T17:57:10Z",
-          "localizedDescription": "v1.2.1 (YTKACE_1.2.1_YouTube_iOS16_21.33.6.ipa)\n\nby @itzzace0\n\nWhat's new:\n• Updated to YouTube 21.49.5\n• Downloads player now has a queue with shuffle, repeat and autoplay, and YouTube-style controls\n• Added Classic Font (turns off YouTube's new title font)\n• Added Remove Comment GIFs\n• Added YouTube Volume Boost gesture to boost the player's volume past 100%\n• Added PiP Only With Button\n• Added Remove Ask\n• Added Remove Lens\n• Ukrainian translation\n\nFixed:\n• Dynamic Island showing Now Playing while the app is open with Background Audio on\n• Menu icons and text not lining up\n• Profile picture not showing in the iPhone Duo tab bar\n• TV client downloads failing on newer YouTube players\n• Tab bar freezing after swiping out of a Short\n• Hidden Save button coming back when a Short is paused\n• Download spacing and Ask overlapping other buttons\n• Thanks not hiding and Ask not moving into ⋯\n• iPad fullscreen bar cutting off buttons\n• ⋯ rows in right-to-left languages\n• Missing Shorts and post markers\n• Shorts download button landing on Like and ⋯ moving down after switching tabs\n\nYouTube 21.49.5 requires iOS 17, so there are two IPAs:\n• `YTKACE_1.2.1_YouTube_21.49.5.ipa` for iOS 17 and newer\n• `YTKACE_1.2.1_YouTube_iOS16_21.33.6.ipa` for iOS 16",
-          "downloadURL": "https://github.com/itzzace/ytkace/releases/download/v1.2.1/YTKACE_1.2.1_YouTube_iOS16_21.33.6.ipa",
-          "size": 134790043,
-          "minOSVersion": "16.0",
-          "maxOSVersion": "16.99"
         },
         {
           "version": "21.47.6",
@@ -104,29 +113,20 @@
           "downloadURL": "https://github.com/itzzace/ytkace/releases/download/v1.1.2/YTKACE_1.1.2_YouTube_21.40.5.ipa",
           "size": 137298992,
           "minOSVersion": "17.0"
-        },
-        {
-          "version": "21.39.4",
-          "buildVersion": "21.39.4",
-          "date": "2026-09-28T19:47:40Z",
-          "localizedDescription": "v1.1.1 (YTKACE_1.1.1_YouTube_21.39.4.ipa)\n\nby @itzzace0\n\nWhat's new:\n• Updated to YouTube 21.39.4\n• Liquid Glass on iOS 26 for the tab bar, top bar buttons, menus, sheets, player buttons and YTKACE popups\n• Liquid Glass settings page with a toggle for each part\n• Selected Tab Color for the tab text or the text and icon\n• Added HLS mode in Playback Fix\n• Added 5x speed in the speed menu\n• Improved native share sheet\n\nFixed:\n• Multiple scrubber dots on feed videos with a custom scrubber\n• Direct downloads using an outdated client\n\nYouTube 21.39.4 requires iOS 17, so there are two IPAs:\n• `YTKACE_1.1.1_YouTube_21.39.4.ipa` for iOS 17 and newer\n• `YTKACE_1.1.1_YouTube_iOS16_21.33.6.ipa` for iOS 16",
-          "downloadURL": "https://github.com/itzzace/ytkace/releases/download/v1.1.1/YTKACE_1.1.1_YouTube_21.39.4.ipa",
-          "size": 137241058,
-          "minOSVersion": "17.0"
         }
       ],
       "appPermissions": {
         "entitlements": [],
         "privacy": {
-          "NSAppleMusicUsageDescription": "This lets you add your own audio files to your videos.",
-          "NSBluetoothPeripheralUsageDescription": "YouTube needs bluetooth access to scan for nearby Cast devices.",
           "NSCameraUsageDescription": "This lets you create videos using the app.",
-          "NSContactsUsageDescription": "Your contacts will be sent to YouTube servers to help you find friends to share videos with.",
+          "NSUserTrackingUsageDescription": "To personalize ads and provide ad measurement, YouTube will link activity from this app with activity from non-Google apps and websites.",
+          "NSBluetoothPeripheralUsageDescription": "YouTube needs bluetooth access to scan for nearby Cast devices.",
           "NSLocalNetworkUsageDescription": "Access to your network allows YouTube to discover and connect to devices such as your TV.",
-          "NSLocationWhenInUseUsageDescription": "This enables local content discovery, improved recommendations, and enhanced search results.",
+          "NSAppleMusicUsageDescription": "This lets you add your own audio files to your videos.",
           "NSMicrophoneUsageDescription": "This lets you include audio with your videos and search using your voice.",
-          "NSPhotoLibraryUsageDescription": "This lets you upload media you've already created.",
-          "NSUserTrackingUsageDescription": "To personalize ads and provide ad measurement, YouTube will link activity from this app with activity from non-Google apps and websites."
+          "NSLocationWhenInUseUsageDescription": "This enables local content discovery, improved recommendations, and enhanced search results.",
+          "NSContactsUsageDescription": "Your contacts will be sent to YouTube servers to help you find friends to share videos with.",
+          "NSPhotoLibraryUsageDescription": "This lets you upload media you've already created."
         }
       },
       "_key": "itzzace/ytkace"
@@ -163,6 +163,14 @@
       },
       "versions": [
         {
+          "version": "0.25.0",
+          "buildVersion": "1b0bde3",
+          "date": "2026-12-11T08:51:00Z",
+          "localizedDescription": "## Changes\r\n\r\n**Full Changelog**: https://github.com/minh-ton/reynard-browser/compare/0.24.3...0.25.0\r\n\r\n### New Features\r\n- You can now receive notifications from websites in active tabs.\r\n- You can now drag files from other apps, such as Files, and drop them onto webpages to upload them.\r\n\r\n### Bug Fixes & Improvements\r\n- Fixed an issue where the app would freeze when switching to another app on iOS 15 - 17.\r\n- Fixed an issue where tabs would occasionally disappear after closing the app on iPhone.\r\n- Fixed an issue where third-party keyboards would switch back to the system keyboard in text fields on iOS 13 and 14 (by @turboegg1145).\r\n- Fixed an issue where the browser would report incorrect or mismatched navigator values in desktop mode or from web workers.\r\n- Fixed an issue where the native fullscreen video player would appear when a website triggered fullscreen on a hidden <video> element.\r\n- Fixed an issue where the audio indicator in the address bar would not show tabs playing audio in the other browsing mode.\r\n- Clearing cookies and website data for a website now clears data for the whole site, including its subdomains.\r\n- Slightly improved the speed of JIT memory preparation on TXM-capable devices.\r\n- Reduced battery usage in the background when JIT is enabled on TXM-capable devices.\r\n\r\n### Engine\r\nUpdated Gecko to [162.0](https://github.com/mozilla-firefox/firefox/commit/FIREFOX_162_0_RELEASE) (released Dec 8, 2026).",
+          "downloadURL": "https://github.com/minh-ton/reynard-browser/releases/download/0.25.0/Reynard.ipa",
+          "size": 111142431
+        },
+        {
           "version": "0.24.3",
           "buildVersion": "7c091b9",
           "date": "2026-12-06T14:22:22Z",
@@ -174,7 +182,7 @@
           "version": "0.24.2",
           "buildVersion": "d9ef102",
           "date": "2026-12-06T05:18:17Z",
-          "localizedDescription": "## Changes\r\n**Full Changelog**: https://github.com/minh-ton/reynard-browser/compare/0.23.3...0.24.2\r\n\r\n### Bug Fixes & Improvements\r\n- Reduced resource usage by prioritizing the tabs you're viewing, suspend inactive ones, and unloading older tabs when memory is low.\r\n- Websites now correctly recognize touch as the primary input instead of a mouse, and can detect when a mouse or trackpad is connected.\r\n- Fixed an issue where the app would freeze when switching to JIT-less mode after a JIT enablement error on TXM-capable devices.\r\n- Fixed an issue where background audio keepalive would not start on TXM-capable devices.\r\n- Fixed occasional crashes caused by UIKit auto layout being triggered off the main thread during Gecko's compositor commits.\r\n- Fixed an issue where the GPU process would repeatedly crash when opening websites with WebGL contents on iOS 13 and 14.\r\n- Fixed an issue where server-side redirects to custom URL schemes would show the \"Unknown Protocol\" error page.\r\n- Made several UI fixes and improvements.\r\n\r\n### Engine\r\nUpdated Gecko to [161.0.1](https://github.com/mozilla-firefox/firefox/commit/FIREFOX_161_0_1_RELEASE) (released Dec 2, 2026).",
+          "localizedDescription": "## Changes\r\n**Full Changelog**: https://github.com/minh-ton/reynard-browser/compare/0.23.3...0.24.2\r\n\r\n### Bug Fixes & Improvements\r\n- Reduced resource usage by prioritizing the tabs you're viewing, suspend inactive ones, and unloading older tabs when memory is low.\r\n- Websites now correctly recognize touch as the primary input instead of a mouse, and can detect when a mouse or trackpad is connected.\r\n- Fixed an issue where the app would freeze when switching to JIT-less mode after a JIT enablement error on TXM-capable devices.\r\n- Fixed occasional crashes caused by UIKit auto layout being triggered off the main thread during Gecko's compositor commits.\r\n- Fixed an issue where the GPU process would repeatedly crash when opening websites with WebGL contents on iOS 13 and 14.\r\n- Fixed an issue where server-side redirects to custom URL schemes would show the \"Unknown Protocol\" error page.\r\n- Made several UI fixes and improvements.\r\n\r\n### Engine\r\nUpdated Gecko to [161.0.1](https://github.com/mozilla-firefox/firefox/commit/FIREFOX_161_0_1_RELEASE) (released Dec 2, 2026).",
           "downloadURL": "https://github.com/minh-ton/reynard-browser/releases/download/0.24.2/Reynard.ipa",
           "size": 115436884
         },
@@ -393,14 +401,6 @@
           "localizedDescription": "## Changes\r\n\r\n**Full Changelog**: https://github.com/minh-ton/reynard-browser/compare/0.4.0...0.5.0\r\n\r\n### New Features\r\n- Added WebRTC support.\r\n- Added W3C touch events support.\r\n- Added Vietnamese input method support.\r\n- Added JIT enablement support for iOS 27.\r\n- Added support for selecting and copying text on a webpage.\r\n- Added support for ProMotion displays and adaptive refresh rates.\r\n- Added page zoom controls for zooming in and out on webpages, accessible from the address bar menu.\r\n- Added Camera, Microphone, Location, and Motion & Orientation Sensors support. You can manage these permissions per site through the new **Website Settings** pane in the address bar menu. For all websites, see **Site Permissions** in the browser settings.\r\n- Autoplay media can now be configured to block audio only or disable automatic playback entirely.\r\n- Search suggestions now appear for queries typed into the address bar. You can also choose the search suggestion provider among Google, Bing, Yahoo, and more. Bookmarks and history entries also appear as suggestions.\r\n- Added a new Homepage that shows your favorite sites, frequently-visited websites, and recently-closed tabs.\r\n- You can now clear your browsing data from the **Clear Browsing Data** section in the browser settings.\r\n- Added many more customizable options in the browser settings.\r\n\r\n### Bug Fixes & Improvements\r\n- Improved iPadOS Split Screen and Slide Over layout support.\r\n- Improved the speed of switching between tabs using the tab bar.\r\n- Improved the tab deletion and new tab workflow in the tab overview.\r\n- Improved the Developer Disk Image mount state check before JIT enablement.\r\n- Improved JIT stability so tab crashes would be less likely to happen mid-use on some devices on iOS 26 or later.\r\n- Fixed an issue where automatic JIT enablement on iOS 17.0 would cause the browser to malfunction (by @StayBlue).\r\n- Webpages no longer stall on network changes, such as transitioning from Wi-Fi to Cellular or switching between Wi-Fi networks.\r\n- Fixed an issue where the add-on popup could not be opened after opening a website from a link preview.\r\n- Text selection highlights inside text input fields are now cleared properly on iOS 16 and older.\r\n- The device touch capability is now correctly reported to websites.\r\n- Fixed an issue where links that open in a new tab automatically would not display their content.\r\n- Rich text copied from the browser no longer appears as gibberish when pasted into another app.\r\n- Fixed an issue where opening a preview link would load the mobile version of the site instead of inheriting the website mode settings.\r\n- Fixed an issue where you cannot move a Favorites bookmark item to a new folder.\r\n- Fixed various UI issues:\r\n    - Fixed an issue where the status bar would be visible in full screen mode.\r\n    - The History page inside the sidebar no longer flickers on website navigation.\r\n    - Fixed an issue where the currently active tab would not be highlighted properly in the tab bar after opening an external link.\r\n    - Fixed an issue where dragging a tab on top of the active tab during tab bar reordering would make the active tab oscillate.\r\n    - Fixed an issue where top address bar mode in portrait on iPhone would cause the tab overview dismiss animation to be scaled incorrectly.\r\n\r\n### Deprecations\r\n- You can no longer enable JIT with a pairing file on iOS 17.3.1 or older. Users on TrollStore-supported versions are recommended to use the TrollStore build for automatic JIT enablement.\r\n\r\n### Engine\r\n- Updated Gecko to [FIREFOX_152_0_2_RELEASE@e784efd](https://github.com/mozilla-firefox/firefox/commit/FIREFOX_152_0_2_RELEASE) (released Jun 23, 2026).",
           "downloadURL": "https://github.com/minh-ton/reynard-browser/releases/download/0.5.0/Reynard.ipa",
           "size": 107730428
-        },
-        {
-          "version": "0.4.0",
-          "buildVersion": "63836c3",
-          "date": "2026-05-24T11:36:15Z",
-          "localizedDescription": "## Changes\r\n\r\n**Full Changelog**: https://github.com/minh-ton/reynard-browser/compare/0.3.0...0.4.0\r\n\r\n### iOS Support\r\nThanks to @ifilipis, Reynard Browser now supports iOS 13! On iOS 13, sideloading the Reynard-Jailbroken.ipa build on a **jailbroken device** is recommended for the best performance and automatic JIT enablement. Use [Filza File Manager](https://www.tigisoftware.com/default/?page_id=78) with [AppSync](https://github.com/akemin-dayo/AppSync) to install.\r\n\r\n### New Features\r\n- Added Private Browsing mode, accessible from the tab switcher.\r\n- Added Bookmarks. Bookmark a website by tapping **Add Bookmark** or **Add to Favorites** in the address bar menu. Access your bookmarks from the sidebar on iPad or the 3-dot menu on the toolbar on iPhone.\r\n- Added the ability to clear the history list directly from the History page.\r\n- Added the ability to open the Downloads folder directly from the Downloads page, with an option to clear the Downloads list. Downloaded files can also be opened using the Files app.\r\n- Added tab reordering. Long press a tab on the tab bar or from the tab switcher to reorganize your tab list.\r\n- Improved tab switcher animations.\r\n- Added link and image previews. Long press on a link or an image to preview, open in a new tab, save, or share.\r\n- Added support for installing add-ons using XPI or ZIP package files.\r\n- Installing an add-on now presents a prompt with a comprehensive required permissions and data collection list, and requires your permission to start installation.\r\n- Add-ons now ask for your confirmation when they request an additional permission or their required permissions change after an update.\r\n- Redesigned the add-on settings page. You can now view the information and permissions of an add-on, or allow optional permissions.\r\n- Added automatic add-on updates. Manual updates can be triggered using the **Update All Add-ons** button inside the add-on settings page.\r\n- Added support for selecting multiple photos or videos from the photo library for the file picker.\r\n- Added Startpage as a search engine option (by @disfordave).\r\n\r\n### Bug Fixes\r\n- Fixed an issue where screen auto-lock would trigger during full screen mode.\r\n- Fixed an issue where the forward and backward buttons would not work on an existing tab after browser startup.\r\n- Fixed an issue where multi-tap gestures would require an additional tap to activate at first.\r\n- Fixed an issue where JIT enablement on iOS 26 would fail to recognize the mount state of the Developer Disk Image.\r\n- The in-app updater in the TrollStore sideloading build now uses TrollStore's URL Scheme to perform updates. Make sure the **URL Scheme Enabled** option is enabled in TrollStore.\r\n- Removed the forced default user agent override to allow add-ons that configure Gecko's user agent to work properly or to set the user agent manually when **Use Android User Agent** is turned off.\r\n- Fixed an issue where **Request Desktop/Mobile Website** would not switch modes correctly on some websites.\r\n- Fixed an issue where opening the camera for file input would always allow both video recording and image capture instead of respecting the accepted file types.\r\n- Fixed various UI issues, especially on the iPad layout.\r\n\r\n### Engine\r\n- Updated Gecko to [FIREFOX_151_0_RELEASE@79eeaf7](https://github.com/mozilla-firefox/firefox/commit/FIREFOX_151_0_RELEASE) (released May 19, 2026).",
-          "downloadURL": "https://github.com/minh-ton/reynard-browser/releases/download/0.4.0/Reynard.ipa",
-          "size": 101879785
         }
       ],
       "_key": "https://github.com/minh-ton/reynard-browser/releases/download/0.0.1-a1/source.json"
